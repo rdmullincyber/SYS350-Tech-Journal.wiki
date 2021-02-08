@@ -1,0 +1,5 @@
+# SYS350 Tech Journal Weekly Reflections
+
+This is the landing page for all of my various Milestone Tech Journals
+# Week 1/2
+* [[Week 1/2 Tech Journal]]
