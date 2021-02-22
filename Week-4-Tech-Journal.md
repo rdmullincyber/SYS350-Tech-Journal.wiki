@@ -1,4 +1,4 @@
-[![](http://img.youtube.com/vi/wiqgeAXStfI/0.jpg)](http://www.youtube.com/watch?v=wiqgeAXStfI "")
+[![](http://img.youtube.com/vi/EHXmYvUmgeI/0.jpg)](http://www.youtube.com/watch?v=EHXmYvUmgeI "")
 
 Above is the link to my video going over my deliverables that I needed to do in order to complete the lab. This video goes over me showing off the successful deployment of my Host Profile on to my Nested ESXI instances. I also talk about the various usages of host profiles within an enterprise and going over the importance of esxtop.
 
