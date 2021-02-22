@@ -21,7 +21,7 @@ I went into Security Settings next, and in here I clicked on Security to take ca
 
 Now we need to apply the Host Profiles to my ESXI hosts, I clicked back on menu to navigate back to my hosts and then I right clicked on each of my ESXI hosts, and then went to Host Profile to attach my newly configured Host Profile. Once I added it, I needed to go to the configure menu for each of my ESXI hosts and then run a Check Compliance to see if it would work. Each of these should fail, because I need to adjust the Host Profile to allow these hosts! To fix this, I went back to the Policies and Profiles section, then to Host Profiles, which is where I can right click on "Host Profile ESXI01-03" to go to Edit Host Customization. Within this menu, I select all three of my hosts, and then navigate to the next page where I need to put in a new password for each of these hosts in order for the Host Profile to push onto these hosts correctly! Once this is done, I went back to my individual hosts and ran the Compliance Check again, upon doing so I was given the green light to "remediate" or also known as applying the new Host Profile configurations, at least to my knowledge! Once I did this, I logged back onto my hosts via SSH and ran specific commands in order to check to see if my Host Profile got applied, which it did! With that, I am done with this lab, and just need to record the video for deliverables!
 
-#02/21/21
+# 02/21/21
 Recorded the video!
 
 
