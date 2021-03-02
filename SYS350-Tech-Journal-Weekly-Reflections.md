@@ -7,3 +7,5 @@ This is the landing page for all of my various Milestone Tech Journals
 * [[Week 3 Tech Journal]]
 # Week 4
 * [[Week 4 Tech Journal]]
+# Week 5
+* [[Week 5 Tech Journal]]
