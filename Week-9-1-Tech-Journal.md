@@ -1,4 +1,4 @@
-[![](http://img.youtube.com/vi/kaAyfXS9mq0/0.jpg)](http://www.youtube.com/watch?v=kaAyfXS9mq0 "")
+[![](http://img.youtube.com/vi/huVkN1fyegA/0.jpg)](http://www.youtube.com/watch?v=huVkN1fyegA "")
 
 Above is the link to my video going over my deliverables that I needed to do in order to complete the lab. This video goes the process of trying to get my vCenter and my nested ESXI's fully upgraded.
 
