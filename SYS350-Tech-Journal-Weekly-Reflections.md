@@ -19,3 +19,6 @@ This is the landing page for all of my various Milestone Tech Journals
 # Week 9
 * [[Week 9-1 Tech Journal]]
 * [[Week 9-2 Tech Journal]]
+# Week 11
+* [[Week 11-1 Tech Journal]]
+* [[Week 11-2 Tech Journal]]
