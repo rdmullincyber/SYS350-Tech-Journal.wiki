@@ -49,3 +49,9 @@ There is no video this lab this week! I beleive most of this was quite easy to s
 ![](https://github.com/rdmullincyber/SYS350-Tech-Journal/blob/main/DC/DC-10.PNG)
 
 ![](https://github.com/rdmullincyber/SYS350-Tech-Journal/blob/main/DC/DC-11.PNG)
+
+![](https://github.com/rdmullincyber/SYS350-Tech-Journal/blob/main/DC/DC-7.PNG)
+
+![](https://github.com/rdmullincyber/SYS350-Tech-Journal/blob/main/DC/DC-8.PNG)
+
+
