@@ -22,3 +22,5 @@ This is the landing page for all of my various Milestone Tech Journals
 # Week 11
 * [[Week 11-1 Tech Journal]]
 * [[Week 11-2 Tech Journal]]
+# Week 12
+* [[Week 12 Tech Journal]]
