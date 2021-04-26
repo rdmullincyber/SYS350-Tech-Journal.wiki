@@ -33,5 +33,26 @@ Australia: 172.20.1.0/24
 
 * To create ADCS, I followed this link: https://www.virtuallyboring.com/setup-microsoft-active-directory-certificate-services-ad-cs/
 
+* Overall, the ADCS part was quite easy, I was able to follow all of the directions quite easily and was able to grab a screen shot of my new CA template and the Issued Certificates for my two DC's. I will show that at the end however, to keep deliverables and writing seperatley.
 
+* To create ADFS, I followed these links:
+https://www.virtuallyboring.com/how-to-setup-microsoft-active-directory-federation-services-adfs/
+https://nolabnoparty.com/en/adfs-3-0-ssl-certificate-signing-request-pt-2/
+http://www.the-teqnician.nl/wp/2017/01/adfs-on-w2016-idpinitiatedsignon-aspx-page-is-by-default-disabled/
+
+* The first link took me throughout the whole process, while the second link was to create my signed certificate, and the last was to enable the login page. Following the first link, the installation went quite well, but when I needed to make my Cert, that is when I had some issues. I could make the Cert request just fine, but I had issues following the instructions above when it came to self signing the cert. It took a while, but after some time, I just simply moved on and began to export my Cert by following the export instructions down further on the second link. From there, I had some more issues following the post installation of ADFS. First, the wizard had a hard time creating a service account and then using it to deploy the ADFS, so I had to go ahead and create one manually to then select for the wizard to use. After that, I had issues connecting to my web page, it wasn't until me realizing that I had to reset the DC that it actually worked. However, I never got the login page, until I realized I skipped over the third link, I then typed in the PowerShell command and was able to login just fine! Anyway, here are my deliverables, a Successful Sign On, My new CA template and my SA!
+
+![](https://github.com/rdmullincyber/SYS350-Tech-Journal/blob/main/ADFS/1.PNG)
+![](https://github.com/rdmullincyber/SYS350-Tech-Journal/blob/main/ADFS/2.PNG)
+![](https://github.com/rdmullincyber/SYS350-Tech-Journal/blob/main/ADFS/3.PNG)
+![](https://github.com/rdmullincyber/SYS350-Tech-Journal/blob/main/ADFS/4.PNG)
+
+## ADCS/ADFS Questions
+* What else is installed and configured when setting up ADFS? How do you think this is leveraged?: When you install ADFS, there are four main components. The AD, which provides information to be used throughout the entire Domain. The Federation Server, which contains the tools needed to manage federated trusts between partners. It processes request from external users and hosts a security token that issues them based on verification of credentials. The Federation Server Proxy is deployed on the external parts of the organization and acts as a man in the middle where users will request tokens. Last there if the ADFS web server where the users log in from.
+
+* What is the purpose of Device Registration? When you go through Device Registration with ADFS, it is so you can utilize Workplace Join, which can make it so users that register their devices so that they can be created and known within your DC/Domain.
+
+* What is the KDC Root Key and how is it leveraged in ADFS?: KDC is the Key Distribution Center, it can create and manage passwords for the gMSA and it shares secrets with other KDS instances inside of the current domain. The values also can change from time to time within the ADFS for increased security, and this help let the other instances know about it.
+
+* Why would you use a service account for ADFS and ADCS? Service Accounts provide more security than regular accounts that you would use to sign in and access the DC with. They are used by services to make changes to the OS, server or other services. This makes it easier for the admins as there is less that they would directly need to do.
 
